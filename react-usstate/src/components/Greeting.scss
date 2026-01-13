@@ -1,0 +1,24 @@
+.greeting {
+  max-width: 400px;
+  margin: 4rem auto;
+  padding: 2rem;
+  border: 2px solid #1e40af;
+  text-align: center;
+
+  h2 {
+    margin-bottom: 1.5rem;
+    color: #1e40af;
+  }
+
+  input {
+    width: 100%;
+    padding: 0.7rem;
+    font-size: 1rem;
+    border: 1px solid #ccc;
+    outline: none;
+
+    &:focus {
+      border-color: #1e40af;
+    }
+  }
+}
